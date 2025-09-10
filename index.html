@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional Mobile Developer Portfolio - Showcasing innovative mobile applications and web development projects">
+    <meta name="keywords" content="mobile developer, portfolio, web development, mobile apps, responsive design">
+    <title>Alex Johnson - Mobile Developer Portfolio</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/base.css" as="style">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">ML</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="hero-greeting">Hello, I'm</span>
+                        <span class="hero-name">Alex Johnson</span>
+                        <span class="hero-role">Mobile Developer</span>
+                    </h1>
+                    <p class="hero-description">
+                        Crafting innovative mobile experiences with cutting-edge technology.
+                        Specialized in creating responsive, user-friendly applications that make a difference.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-avatar">
+                        <div class="avatar-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <a href="#about" class="scroll-indicator">
+                    <span class="scroll-text">Scroll Down</span>
+                    <span class="scroll-arrow"></span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+            <div class="bg-shape shape-3"></div>
+            <div class="bg-shape shape-4"></div>
+            <div class="bg-shape shape-5"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-photo">
+                        <div class="photo-placeholder"></div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <div class="about-bio">
+                        <h3>Hi there! I'm Alex Johnson</h3>
+                        <p>
+                            A passionate mobile developer with over 5 years of experience creating
+                            innovative mobile applications and responsive web solutions. I specialize
+                            in React Native, Flutter, and modern web technologies.
+                        </p>
+                        <p>
+                            My journey in tech started with a curiosity about how apps work, and it
+                            has evolved into a career dedicated to building digital experiences that
+                            users love. I believe in clean code, intuitive design, and continuous learning.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-number">50+</span>
+                            <span class="highlight-text">Projects Completed</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-number">5+</span>
+                            <span class="highlight-text">Years Experience</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-number">100%</span>
+                            <span class="highlight-text">Client Satisfaction</span>
+                        </div>
+                    </div>
+
+                    <div class="about-motto">
+                        <blockquote>
+                            "Code is like humor. When you have to explain it, it's bad."
+                            <cite>- My Development Philosophy</cite>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3 class="category-title">Frontend Development</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React Native</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Flutter</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript/TypeScript</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="92"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 & CSS3</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Backend & Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Firebase</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">UI/UX Design</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Soft Skills</h3>
+                    <div class="soft-skills">
+                        <span class="soft-skill-tag">Problem Solving</span>
+                        <span class="soft-skill-tag">Team Leadership</span>
+                        <span class="soft-skill-tag">Communication</span>
+                        <span class="soft-skill-tag">Project Management</span>
+                        <span class="soft-skill-tag">Mentoring</span>
+                        <span class="soft-skill-tag">Agile/Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Achievements</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3 class="timeline-title">Web Developer</h3>
+                        <h4 class="timeline-company">Freelance & Personal Projects</h4>
+                        <p class="timeline-description">
+                            Developing responsive web applications using modern technologies like HTML5, CSS3,
+                            JavaScript, and various frameworks. Focus on creating user-friendly interfaces
+                            and implementing best practices in web development.
+                        </p>
+                        <div class="timeline-achievements">
+                            <span class="achievement-tag">Frontend Development</span>
+                            <span class="achievement-tag">Responsive Design</span>
+                            <span class="achievement-tag">Modern Web Technologies</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - Present</div>
+                        <h3 class="timeline-title">PC Assembly Technician</h3>
+                        <h4 class="timeline-company">Hardware Specialist</h4>
+                        <p class="timeline-description">
+                            Experienced in PC assembly, hardware troubleshooting, and system optimization.
+                            Built custom gaming and workstation PCs, performed hardware upgrades, and
+                            provided technical support for various computer systems.
+                        </p>
+                        <div class="timeline-achievements">
+                            <span class="achievement-tag">Hardware Assembly</span>
+                            <span class="achievement-tag">System Optimization</span>
+                            <span class="achievement-tag">Technical Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="achievements-section">
+                <h3 class="achievements-title">Notable Achievements</h3>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🏆</div>
+                        <h4>Best in Mobile Legends</h4>
+                        <p>Achieved top-tier ranking in Mobile Legends, demonstrating strategic thinking and competitive
+                            gaming skills</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🤖</div>
+                        <h4>AI Master</h4>
+                        <p>Recognized expertise in artificial intelligence technologies and machine learning
+                            applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="personal-section">
+                <h3 class="personal-title">Beyond Code</h3>
+                <div class="hobbies-interests">
+                    <div class="hobby-item">
+                        <span class="hobby-icon">📸</span>
+                        <span class="hobby-text">Photography</span>
+                    </div>
+                    <div class="hobby-item">
+                        <span class="hobby-icon">🎸</span>
+                        <span class="hobby-text">Music Production</span>
+                    </div>
+                    <div class="hobby-item">
+                        <span class="hobby-icon">🏃‍♂️</span>
+                        <span class="hobby-text">Marathon Running</span>
+                    </div>
+                    <div class="hobby-item">
+                        <span class="hobby-icon">📚</span>
+                        <span class="hobby-text">Tech Blogging</span>
+                    </div>
+                    <div class="hobby-item">
+                        <span class="hobby-icon">🌱</span>
+                        <span class="hobby-text">Sustainable Tech</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some of my best work</p>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">FitTracker Pro</h3>
+                        <p class="project-description">
+                            Comprehensive fitness tracking app with AI-powered workout recommendations
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">ML Kit</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">EcoShop</h3>
+                        <p class="project-description">
+                            Sustainable shopping app connecting users with eco-friendly products
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">TaskFlow Dashboard</h3>
+                        <p class="project-description">
+                            Modern project management dashboard with real-time collaboration
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Socket.io</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">MindfulMoments</h3>
+                        <p class="project-description">
+                            Meditation and mindfulness app with guided sessions and progress tracking
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Redux</span>
+                            <span class="tech-tag">Audio API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ui">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Design System</h3>
+                        <p class="project-description">
+                            Comprehensive design system with reusable components and guidelines
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Storybook</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Documentation</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-thumbnail"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">CryptoTracker</h3>
+                        <p class="project-description">
+                            Real-time cryptocurrency tracking with portfolio management features
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">API Integration</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">Live Demo</a>
+                            <a href="#" class="project-link" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-subtitle">Ready to bring your ideas to life</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>mlapating_220000001421@uic.edu.ph</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>123568910</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Davao City, Japan</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Connect With Me</h3>
+                        <div class="social-icons">
+                            <a href="https://github.com/LrenceLapating" class="social-link github-link"
+                                aria-label="GitHub" target="_blank">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link facebook-link" aria-label="Facebook" target="_blank">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form class="form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" required>
+                            <label for="name" class="form-label">Your Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <label for="email" class="form-label">Your Email</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" class="form-input" required>
+                            <label for="subject" class="form-label">Subject</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input form-textarea" rows="5"
+                                required></textarea>
+                            <label for="message" class="form-label">Your Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">Sending...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Alex Johnson. All rights reserved.</p>
+                    <p>Built with ❤️ using HTML & CSS</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="assets/resume.pdf" class="footer-link" download>Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <span class="back-to-top-icon">↑</span>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/github-api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

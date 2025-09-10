@@ -1,0 +1,719 @@
+/* Animation Styles */
+
+/* Keyframe Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0) rotate(45deg);
+    }
+    40% {
+        transform: translateY(-10px) rotate(45deg);
+    }
+    60% {
+        transform: translateY(-5px) rotate(45deg);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+/* Page Load Animations */
+.hero-greeting {
+    animation: fadeInDown 1s var(--ease-out-cubic) 0.2s both;
+}
+
+.hero-name {
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.4s both;
+}
+
+.hero-role {
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.6s both;
+}
+
+.hero-description {
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.8s both;
+}
+
+.hero-buttons {
+    animation: fadeInUp 1s var(--ease-out-cubic) 1s both;
+}
+
+.hero-avatar {
+    animation: scaleIn 1s var(--ease-out-cubic) 0.5s both;
+}
+
+.hero-scroll {
+    animation: fadeIn 1s var(--ease-out-cubic) 1.2s both;
+}
+
+/* Navigation Animations */
+.nav {
+    animation: fadeInDown 0.8s var(--ease-out-cubic) both;
+}
+
+.nav-menu.active {
+    animation: slideInRight 0.3s var(--ease-out-cubic) both;
+}
+
+.nav-link {
+    transition: all var(--transition-base);
+}
+
+.nav-toggle.active .hamburger:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav-toggle.active .hamburger:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.active .hamburger:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Scroll-triggered Animations */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s var(--ease-out-cubic);
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Section Animations */
+.section-title {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) both;
+}
+
+.section-subtitle {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) 0.2s both;
+}
+
+/* About Section Animations */
+.about-photo {
+    animation: scaleIn 1s var(--ease-out-cubic) both;
+    transition: transform var(--transition-base);
+}
+
+.about-photo:hover {
+    transform: scale(1.05);
+}
+
+.about-bio {
+    animation: fadeInRight 1s var(--ease-out-cubic) 0.3s both;
+}
+
+.about-highlights {
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.5s both;
+}
+
+.highlight-item {
+    transition: transform var(--transition-base);
+}
+
+.highlight-item:hover {
+    transform: translateY(-5px);
+}
+
+.highlight-number {
+    animation: pulse 2s infinite;
+}
+
+/* Skills Animations */
+.skills-category {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) both;
+}
+
+.skills-category:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.skills-category:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.skills-category:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.skill-item {
+    animation: fadeInLeft 0.6s var(--ease-out-cubic) both;
+}
+
+.skill-item:nth-child(1) { animation-delay: 0.1s; }
+.skill-item:nth-child(2) { animation-delay: 0.2s; }
+.skill-item:nth-child(3) { animation-delay: 0.3s; }
+.skill-item:nth-child(4) { animation-delay: 0.4s; }
+
+/* Skill Bar Animation */
+.skill-progress[data-width="95"] { width: 95%; }
+.skill-progress[data-width="90"] { width: 90%; }
+.skill-progress[data-width="92"] { width: 92%; }
+.skill-progress[data-width="88"] { width: 88%; }
+.skill-progress[data-width="85"] { width: 85%; }
+.skill-progress[data-width="80"] { width: 80%; }
+.skill-progress[data-width="75"] { width: 75%; }
+
+.soft-skill-tag {
+    animation: fadeInUp 0.5s var(--ease-out-cubic) both;
+}
+
+.soft-skill-tag:nth-child(1) { animation-delay: 0.1s; }
+.soft-skill-tag:nth-child(2) { animation-delay: 0.2s; }
+.soft-skill-tag:nth-child(3) { animation-delay: 0.3s; }
+.soft-skill-tag:nth-child(4) { animation-delay: 0.4s; }
+.soft-skill-tag:nth-child(5) { animation-delay: 0.5s; }
+.soft-skill-tag:nth-child(6) { animation-delay: 0.6s; }
+
+/* Timeline Animations */
+.timeline-item {
+    animation: fadeInLeft 0.8s var(--ease-out-cubic) both;
+}
+
+.timeline-item:nth-child(1) { animation-delay: 0.1s; }
+.timeline-item:nth-child(2) { animation-delay: 0.3s; }
+.timeline-item:nth-child(3) { animation-delay: 0.5s; }
+
+.timeline-marker {
+    animation: scaleIn 0.5s var(--ease-out-cubic) both;
+}
+
+.timeline-item:nth-child(1) .timeline-marker { animation-delay: 0.2s; }
+.timeline-item:nth-child(2) .timeline-marker { animation-delay: 0.4s; }
+.timeline-item:nth-child(3) .timeline-marker { animation-delay: 0.6s; }
+
+/* Achievement Cards Animation */
+.achievement-card {
+    animation: scaleIn 0.6s var(--ease-out-cubic) both;
+}
+
+.achievement-card:nth-child(1) { animation-delay: 0.1s; }
+.achievement-card:nth-child(2) { animation-delay: 0.2s; }
+.achievement-card:nth-child(3) { animation-delay: 0.3s; }
+.achievement-card:nth-child(4) { animation-delay: 0.4s; }
+
+.achievement-icon {
+    transition: transform var(--transition-base);
+}
+
+.achievement-card:hover .achievement-icon {
+    transform: scale(1.1);
+}
+
+/* Hobby Items Animation */
+.hobby-item {
+    animation: fadeInUp 0.5s var(--ease-out-cubic) both;
+}
+
+.hobby-item:nth-child(1) { animation-delay: 0.1s; }
+.hobby-item:nth-child(2) { animation-delay: 0.2s; }
+.hobby-item:nth-child(3) { animation-delay: 0.3s; }
+.hobby-item:nth-child(4) { animation-delay: 0.4s; }
+.hobby-item:nth-child(5) { animation-delay: 0.5s; }
+
+/* Project Cards Animation */
+.project-card {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) both;
+}
+
+.project-card:nth-child(1) { animation-delay: 0.1s; }
+.project-card:nth-child(2) { animation-delay: 0.2s; }
+.project-card:nth-child(3) { animation-delay: 0.3s; }
+.project-card:nth-child(4) { animation-delay: 0.4s; }
+.project-card:nth-child(5) { animation-delay: 0.5s; }
+.project-card:nth-child(6) { animation-delay: 0.6s; }
+
+.project-thumbnail {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-thumbnail::before {
+    content: '📱';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    opacity: 0.7;
+}
+
+/* Clean project thumbnails - no emojis */
+
+/* Filter Buttons Animation */
+.filter-btn {
+    animation: fadeInUp 0.5s var(--ease-out-cubic) both;
+}
+
+.filter-btn:nth-child(1) { animation-delay: 0.1s; }
+.filter-btn:nth-child(2) { animation-delay: 0.2s; }
+.filter-btn:nth-child(3) { animation-delay: 0.3s; }
+.filter-btn:nth-child(4) { animation-delay: 0.4s; }
+
+/* Contact Section Animations */
+.contact-item {
+    animation: fadeInLeft 0.6s var(--ease-out-cubic) both;
+}
+
+.contact-item:nth-child(1) { animation-delay: 0.1s; }
+.contact-item:nth-child(2) { animation-delay: 0.2s; }
+.contact-item:nth-child(3) { animation-delay: 0.3s; }
+
+.social-links {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) 0.4s both;
+}
+
+.social-link {
+    animation: scaleIn 0.5s var(--ease-out-cubic) both;
+}
+
+.social-link:nth-child(1) { animation-delay: 0.1s; }
+.social-link:nth-child(2) { animation-delay: 0.2s; }
+.social-link:nth-child(3) { animation-delay: 0.3s; }
+.social-link:nth-child(4) { animation-delay: 0.4s; }
+
+.contact-form {
+    animation: fadeInRight 0.8s var(--ease-out-cubic) 0.2s both;
+}
+
+.form-group {
+    animation: fadeInUp 0.6s var(--ease-out-cubic) both;
+}
+
+.form-group:nth-child(1) { animation-delay: 0.1s; }
+.form-group:nth-child(2) { animation-delay: 0.2s; }
+.form-group:nth-child(3) { animation-delay: 0.3s; }
+.form-group:nth-child(4) { animation-delay: 0.4s; }
+
+.btn-submit {
+    animation: fadeInUp 0.6s var(--ease-out-cubic) 0.5s both;
+}
+
+/* Loading Animation */
+.btn-submit.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: rotate 1s linear infinite;
+}
+
+/* Footer Animation */
+.footer {
+    animation: fadeInUp 0.8s var(--ease-out-cubic) both;
+}
+
+/* Back to Top Animation */
+.back-to-top {
+    animation: pulse 2s infinite;
+}
+
+/* Hover Animations */
+.btn:hover {
+    animation: pulse 0.5s ease-in-out;
+}
+
+/* Responsive Animation Adjustments */
+@media (max-width: 768px) {
+    /* Reduce animation complexity on mobile */
+    .bg-shape {
+        animation-duration: 8s;
+    }
+    
+    .highlight-number {
+        animation: none;
+    }
+    
+    .achievement-icon {
+        animation: none;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .scroll-arrow {
+        animation: none;
+    }
+    
+    .bg-shape {
+        animation: none;
+    }
+    
+    .skill-progress {
+        transition: none;
+    }
+}
+
+/* High Performance Mode */
+@media (max-width: 480px) {
+    /* Simplify animations for better performance on older devices */
+    .hero-background {
+        display: none;
+    }
+    
+    .skill-progress::after {
+        display: none;
+    }
+    
+    .project-overlay {
+        position: static;
+        opacity: 1;
+        background: rgba(0, 0, 0, 0.9);
+        margin-top: var(--space-4);
+    }
+    
+    .project-card:hover {
+        transform: none;
+    }
+}/* Ad
+vanced Animations for Semi-Dark Theme */
+
+@keyframes neonGlow {
+    0%, 100% {
+        text-shadow: 
+            0 0 5px currentColor,
+            0 0 10px currentColor,
+            0 0 15px currentColor,
+            0 0 20px var(--neon-blue);
+    }
+    50% {
+        text-shadow: 
+            0 0 2px currentColor,
+            0 0 5px currentColor,
+            0 0 8px currentColor,
+            0 0 12px var(--neon-blue);
+    }
+}
+
+@keyframes particleFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.7;
+    }
+    33% {
+        transform: translateY(-20px) rotate(120deg);
+        opacity: 1;
+    }
+    66% {
+        transform: translateY(-10px) rotate(240deg);
+        opacity: 0.8;
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 
+            0 0 20px rgba(0, 212, 255, 0.3),
+            0 0 40px rgba(0, 212, 255, 0.2),
+            0 0 60px rgba(0, 212, 255, 0.1);
+    }
+    50% {
+        box-shadow: 
+            0 0 30px rgba(0, 212, 255, 0.5),
+            0 0 60px rgba(0, 212, 255, 0.3),
+            0 0 90px rgba(0, 212, 255, 0.2);
+    }
+}
+
+@keyframes matrixRain {
+    0% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* Enhanced Hero Animations */
+.hero-name {
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.4s both, neonGlow 3s ease-in-out infinite 2s;
+    background: var(--gradient-neon);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: fadeInUp 1s var(--ease-out-cubic) 0.4s both, gradientShift 4s ease infinite 1s;
+}
+
+/* Enhanced Skill Bars */
+.skill-progress {
+    position: relative;
+    background: var(--gradient-primary);
+    box-shadow: 
+        inset 0 2px 4px rgba(0, 0, 0, 0.3),
+        0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.skill-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: shimmer 2s infinite;
+}
+
+/* Simple Animation for Cards */
+.achievement-card {
+    transition: all var(--transition-base);
+}
+
+.achievement-card:nth-child(1) { animation-delay: 0s; }
+.achievement-card:nth-child(2) { animation-delay: 1.5s; }
+.achievement-card:nth-child(3) { animation-delay: 3s; }
+.achievement-card:nth-child(4) { animation-delay: 4.5s; }
+
+/* Enhanced Hover Effects */
+.nav-link:hover {
+    text-shadow: 0 0 10px var(--neon-blue);
+    animation: neonGlow 1s ease-in-out;
+}
+
+.btn-primary {
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+.btn-primary:hover {
+    animation: glowPulse 1s ease-in-out infinite;
+}
+
+/* Background Matrix Effect */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(90deg, transparent 98%, rgba(0, 255, 255, 0.1) 100%),
+        linear-gradient(0deg, transparent 98%, rgba(0, 255, 255, 0.1) 100%);
+    background-size: 50px 50px;
+    animation: matrixRain 20s linear infinite;
+    opacity: 0.1;
+    z-index: 1;
+}
+
+/* Enhanced Timeline */
+.timeline::before {
+    background: var(--gradient-primary);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+    animation: glowPulse 4s ease-in-out infinite;
+}
+
+.timeline-marker {
+    background: var(--primary-color);
+    box-shadow: 
+        0 0 20px rgba(0, 212, 255, 0.6),
+        inset 0 0 10px rgba(0, 212, 255, 0.3);
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+/* Social Links Glow */
+.social-link {
+    animation: glowPulse 4s ease-in-out infinite;
+}
+
+.social-link:nth-child(1) { animation-delay: 0s; }
+.social-link:nth-child(2) { animation-delay: 1s; }
+.social-link:nth-child(3) { animation-delay: 2s; }
+.social-link:nth-child(4) { animation-delay: 3s; }
+
+/* Enhanced Form Styling */
+.form-input:focus {
+    box-shadow: 
+        0 0 0 3px rgba(0, 212, 255, 0.2),
+        0 0 20px rgba(0, 212, 255, 0.3);
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+/* Particle System */
+.hero-background::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(2px 2px at 20px 30px, rgba(0, 255, 255, 0.3), transparent),
+        radial-gradient(2px 2px at 40px 70px, rgba(191, 0, 255, 0.3), transparent),
+        radial-gradient(1px 1px at 90px 40px, rgba(255, 0, 128, 0.3), transparent),
+        radial-gradient(1px 1px at 130px 80px, rgba(0, 212, 255, 0.3), transparent);
+    background-repeat: repeat;
+    background-size: 200px 100px;
+    animation: particleFloat 15s linear infinite;
+    opacity: 0.6;
+}
